@@ -18,7 +18,7 @@ Tecnologías:
 - scikit-learn
 - JupyterLab
 
-En esta práctica se ha construido un modelo de regresión para predecir el precio de alojamientos de Airbnb.  
+Hemos construido un modelo de regresión para predecir el precio de alojamientos de Airbnb.  
 > El modelo que ofrece mejores resultados para predecir el precio de los alojamientos de Airbnb es Random Forest, ya que obtiene el menor error y el mayor R² tanto en validación cruzada como en test.
 >
 > Aunque el modelo no explica toda la variabilidad del precio, consigue un rendimiento razonable para un problema real con datos heterogéneos, valores atípicos y factores difíciles de medir.
